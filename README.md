@@ -46,20 +46,18 @@ thứ ba dùng lại **cùng một license đó**: chỉ cần đăng nhập cù
 > Nếu đăng nhập bằng **tài khoản khác** với tài khoản sở hữu license thì key sẽ bị từ chối. Đây là
 > nguyên nhân phổ biến nhất khi máy thứ hai không kích hoạt được.
 
-### 5. Hai thứ cần cài thêm trên máy
+### 5. Lần đầu mở sẽ mất thêm một hai phút
 
-App sẽ tự lo phần kết nối mạng riêng — không cần làm gì. Nhưng có **hai driver** phải cài, và app
-không tự làm hộ:
+Lần đầu, app tự cài hai thứ máy bạn chưa có: **thành phần mạng** và **driver tay cầm ảo**. Bạn không
+phải bấm gì — trên màn hình sẽ có dòng chữ và vòng xoay trong lúc nó làm.
 
-**Thành phần mạng (Tailscale).** Nếu chưa có, màn hình khoá sẽ hiện nút **Install network component**.
-Bấm và chờ xong.
+Nếu app báo **"Restart CoPlay to finish"** thì đóng app và mở lại. Driver tay cầm chỉ có tác dụng sau
+khi mở lại.
 
-**Driver tay cầm ảo (ViGEm).** Vào **Settings → Advanced → Install ViGEm**. Có thể cần khởi động lại
-máy.
-
-> **Đừng bỏ qua bước ViGEm.** Thiếu nó, app vẫn chạy bình thường, bạn vẫn vào được phòng và vẫn **thấy
-> game** — nhưng **tay cầm sẽ không điều khiển được gì cả**, và không có thông báo lỗi nào. Nếu bạn vào
-> được phòng mà tay cầm không phản hồi, đây gần như luôn là nguyên nhân.
+> Nếu bạn vào được phòng, **thấy game**, nhưng **tay cầm không điều khiển được gì** — gần như luôn là
+> vì chưa mở lại app sau khi cài driver, hoặc driver chưa cài được. Vào **Settings** xem có dòng
+> *"This computer needs one more step"* không; nếu cần, cài tay ở **Settings → Advanced → Install
+> ViGEm** rồi mở lại app.
 
 ### 6. Chỉ máy chủ cần có game
 
@@ -84,7 +82,7 @@ Tải bản cài mới và chạy như lần đầu. **Không cần đăng nhậ
 
 ## Gặp vấn đề
 
-- **Tay cầm không phản hồi** → chưa cài ViGEm (mục 5)
+- **Tay cầm không phản hồi** → mở lại app; nếu vẫn vậy, xem mục 5
 - **Không nhận được email xác nhận** → xem hộp thư rác; địa chỉ gửi thuộc `coplay.workspaces.com.vn`
 - **Máy thứ hai không kích hoạt được** → kiểm tra xem có đang đăng nhập đúng tài khoản sở hữu license không
 - **"CoPlay needs to reach the licence server at least once a day"** → máy đã offline quá 24 giờ; nối
